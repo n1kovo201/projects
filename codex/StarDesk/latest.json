@@ -1,12 +1,14 @@
 {
+  "notes": "修复便携版打开管理器时的启动错误。保留轻量主题库、双预览、快速微调与随主题配色。",
   "core": {
     "base": "c42f387a30f2af1521e47bcc208fe4aab1cba53191b076ba0969d87df47f6b26",
-    "offset": 70,
-    "size": 73195,
-    "sha256": "2c81a03a89dba9a965a48f7b1d3b2df5b63e323fa6e1c117e06853a238b61c3a"
+    "offset": 71,
+    "size": 87411,
+    "sha256": "5ccb12ac58324795873e0296e5cda1ae4ee07d0626fb30ba5b49dc6e47742778"
   },
   "product": "StarDesk-Windows-x64",
-  "version": "2.9.2",
-  "size": 28584379,
-  "sha256": "bf2dd324e870b5e369f61d495acb5517f67c74fbd248de2c93a54a7cd890d022"
+  "version": "2.10.2",
+  "size": 28616173,
+  "sha256": "5701a17e2e267103783d0f713a07587d67ff6cd6a2ac5a5bb2deb6b8b57156b9",
+  "signature": "DEyCjADphIkiUIx+BTtP6+Z/7vF3IO7oLobDgvdxC39+usnsz5y8/twjEvyr8rlukNYuzu+VX5U24uZbWWAv3A=="
 }
