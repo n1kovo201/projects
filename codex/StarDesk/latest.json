@@ -1,6 +1,12 @@
 {
+  "core": {
+    "base": "c42f387a30f2af1521e47bcc208fe4aab1cba53191b076ba0969d87df47f6b26",
+    "offset": 70,
+    "size": 73195,
+    "sha256": "2c81a03a89dba9a965a48f7b1d3b2df5b63e323fa6e1c117e06853a238b61c3a"
+  },
   "product": "StarDesk-Windows-x64",
-  "version": "2.9.1",
-  "size": 28509058,
-  "sha256": "e04522fcc06bc67004996bd899be622f999025af7c70a0fc5fd5bd8b061b589b"
+  "version": "2.9.2",
+  "size": 28584379,
+  "sha256": "bf2dd324e870b5e369f61d495acb5517f67c74fbd248de2c93a54a7cd890d022"
 }
