@@ -12,7 +12,7 @@
 
 用户希望安装时，请在用户的 Windows 电脑上完成以下操作。如果只有聊天或云端环境，请提供下载链接和手动步骤，并说明哪些操作需要用户在本机完成。
 
-1. **检查现有安装。** 确认系统为 Windows x64。先检查桌面「星笺启动」快捷方式的目标和用户指定的目录。已有 2.9.1 或更高版本时，打开原目录的 `Open.cmd`，优先使用「检查更新」，保留原路径和 `library`。已是最新版就直接核对入口。2.9.0 及更早版本需要手动升级，请先备份旧目录，保留主题、图标和设置，不要直接覆盖旧文件。
+1. **检查现有安装。** 确认系统为 Windows x64。先检查桌面「星笺启动」快捷方式的目标和用户指定的目录。如果 2.10.1 无法启动，请保留原目录和 `library`，将新版解压到另一个空目录，确认新版预览正常后再迁移个人主题。已有可正常启动的 2.9.1 或更高版本时，打开原目录的 `Open.cmd`，优先使用「检查更新」，保留原路径和 `library`。已是最新版就直接核对入口。2.9.0 及更早版本需要手动升级，请先备份旧目录，保留主题、图标和设置，不要直接覆盖旧文件。
 2. **获取最新版。** 读取[实时版本清单 latest.json](https://raw.githubusercontent.com/n1kovo201/projects/main/codex/StarDesk/latest.json)。确认 `product` 为 `StarDesk-Windows-x64`，`version` 为三段数字。将下面两处 `{version}` 都替换为该版本号，下载完整便携包。首次安装不要使用 `core` 小包或 GitHub 的 Source code。
 
    ```text
@@ -27,11 +27,13 @@
 
 ## 📥 下载
 
-**当前版本：v2.9.2**
+**当前版本：v2.10.2**
 
-[点击下载星笺 Windows x64 便携版](https://github.com/n1kovo201/projects/releases/download/stardesk-v2.9.2/StarDesk-2.9.2-Portable-Windows-x64.zip)
+[点击下载星笺 Windows x64 便携版](https://github.com/n1kovo201/projects/releases/download/stardesk-v2.10.2/StarDesk-2.10.2-Portable-Windows-x64.zip)
 
 [查看历史版本](https://github.com/n1kovo201/projects/releases?q=stardesk)
+
+**2.10.1 无法启动时**，请下载新版并解压到新的空目录，双击 `Open.cmd`。保留旧目录中的 `library`，避免丢失个人主题与设置。
 
 ## ✨ 功能特色
 
@@ -75,6 +77,10 @@
 仅替换发生变化的程序文件，保留原有主题和设置。
 
 运行环境或内置资源发生变化时可能需要完整更新。
+
+## 设置与维护
+
+在管理器中打开「设置与维护」，可以调整启动方式、自动检查更新和主题归档位置，管理备份、查看版本记录或预览并导出本机诊断报告。从 2.10.0 起，星笺在安装更高版本前会验证更新清单的签名。首次安装请核对下载来源和校验值。
 
 ## ⚙️ 系统要求
 
